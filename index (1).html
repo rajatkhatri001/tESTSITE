@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alex Morgan Physiotherapy | Move well, hurt less</title>
+<meta name="description" content="Physiotherapy for back pain, sports injuries and post-surgery recovery. Book an assessment with Alex Morgan.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f7f6; --surface:#ffffff; --ink:#1c2a31; --muted:#51636b;
+  --teal:#0f5e63; --teal-ink:#ffffff; --mint:#d6e9e5; --amber:#e8a33d; --line:#c9d9d5;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1b1f; --surface:#16262b; --ink:#e8f1ef; --muted:#9db2b0;
+    --teal:#5fc2b8; --teal-ink:#0f1b1f; --mint:#1d3a3c; --amber:#f0b45a; --line:#2a4146;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:700}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:700}
+h3{font-size:1.2rem;font-weight:500}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.8rem;padding-bottom:.8rem}
+.brand{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;text-decoration:none;color:var(--ink)}
+nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--teal)}
+.btn{display:inline-block;background:var(--teal);color:var(--teal-ink);padding:.8rem 1.4rem;border-radius:6px;text-decoration:none;font-weight:600}
+.btn:hover{filter:brightness(1.1)}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.hero{padding:4rem 0 3rem}
+.hero .wrap{display:grid;gap:2.5rem;grid-template-columns:1.2fr 1fr;align-items:center}
+.hero p.lead{font-size:1.2rem;color:var(--muted)}
+.actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.arc{width:100%;height:auto}
+.arc .track{stroke:var(--line)}
+.arc .range{stroke:var(--teal)}
+.arc .pivot{fill:var(--amber)}
+.arc text{fill:var(--muted);font:600 13px "Source Sans 3",sans-serif}
+section{padding:3.5rem 0}
+.band{background:var(--mint)}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.item{background:var(--surface);border-left:4px solid var(--teal);padding:1.2rem 1.3rem}
+.item p{margin:0;color:var(--muted)}
+.steps{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;background:var(--surface);padding:1.2rem 1.3rem}
+.steps li::before{content:"Step " counter(s);display:block;font-weight:600;color:var(--teal);margin-bottom:.3rem}
+.steps p{margin:0;color:var(--muted)}
+.about{display:grid;gap:2rem;grid-template-columns:1fr 1.4fr;align-items:start}
+.portrait{aspect-ratio:4/5;background:var(--mint);border:2px dashed var(--line);display:grid;place-items:center;color:var(--muted);text-align:center;padding:1rem}
+.facts{list-style:none;padding:0;margin:0 0 1em}
+.facts li{padding:.45rem 0;border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;max-width:420px}
+td{padding:.45rem 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;color:var(--muted)}
+.contact{display:grid;gap:2rem;grid-template-columns:1fr 1fr}
+footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media (max-width:760px){
+  .hero .wrap,.about,.contact{grid-template-columns:1fr}
+  .hero{padding-top:2.5rem}
+  .portrait{aspect-ratio:16/9}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Alex Morgan Physiotherapy</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#visit">First visit</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Move well. Hurt less.</h1>
+        <p class="lead">One-to-one physiotherapy for back and neck pain, sports injuries and recovery after surgery. Every plan starts with finding the cause, not just treating the sore spot.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Book an assessment</a>
+          <a class="btn alt" href="tel:+10000000000">Call +1 000 000 0000</a>
+        </div>
+      </div>
+      <svg class="arc" viewBox="0 0 320 240" role="img" aria-label="Diagram of a joint moving through its range of motion">
+        <path class="track" d="M40 200 A160 160 0 0 1 280 200" fill="none" stroke-width="14" stroke-linecap="round"/>
+        <path class="range" d="M40 200 A160 160 0 0 1 200 40" fill="none" stroke-width="14" stroke-linecap="round"/>
+        <line x1="160" y1="200" x2="200" y2="48" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
+        <circle class="pivot" cx="160" cy="200" r="13"/>
+        <text x="30" y="226">Start</text>
+        <text x="236" y="226">Full range</text>
+      </svg>
+    </div>
+  </div>
+
+  <section id="services" class="band">
+    <div class="wrap">
+      <h2>What I treat</h2>
+      <div class="grid">
+        <div class="item"><h3>Back and neck pain</h3><p>Stiffness, sciatica, desk-related strain and flare-ups that keep coming back.</p></div>
+        <div class="item"><h3>Sports injuries</h3><p>Sprains, tendon problems and overuse injuries, with a clear plan to return to your sport.</p></div>
+        <div class="item"><h3>Post-surgery rehab</h3><p>Guided recovery after joint replacement, ligament repair and other operations.</p></div>
+        <div class="item"><h3>Joint and arthritis care</h3><p>Exercise and manual therapy to keep knees, hips and shoulders moving comfortably.</p></div>
+        <div class="item"><h3>Posture and ergonomics</h3><p>Practical changes to your workspace and daily habits.</p></div>
+        <div class="item"><h3>Older adults and balance</h3><p>Strength and balance programmes that lower the risk of falls.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <h2>What happens at your first visit</h2>
+      <ol class="steps">
+        <li><h3>We talk</h3><p>You tell me what hurts, when it started and what you want to get back to.</p></li>
+        <li><h3>I assess</h3><p>I check movement, strength and the way you load each joint.</p></li>
+        <li><h3>You get a plan</h3><p>A diagnosis in plain language, with treatment and home exercises.</p></li>
+        <li><h3>We track progress</h3><p>Each follow-up measures what has improved and adjusts the plan.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="about" class="band">
+    <div class="wrap about">
+      <div class="portrait">Replace with your photo<br>(images/portrait.jpg)</div>
+      <div>
+        <h2>About Alex</h2>
+        <p>Alex Morgan is a chartered physiotherapist with 12 years of experience in hospital and private clinics. Treatment combines hands-on therapy with exercise you can keep doing at home, so results last after you leave.</p>
+        <ul class="facts">
+          <li>BSc Physiotherapy, University of Example</li>
+          <li>Registered with the national physiotherapy board</li>
+          <li>Postgraduate training in sports and musculoskeletal care</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div>
+        <h2>Book an appointment</h2>
+        <p>Call or email and I will reply within one working day. Your first assessment lasts 60 minutes.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:hello@example.com?subject=Appointment%20request">Email to book</a>
+          <a class="btn alt" href="tel:+10000000000">Call now</a>
+        </div>
+      </div>
+      <div>
+        <h3>Clinic</h3>
+        <p>123 Example Street<br>Your City, 00000</p>
+        <h3>Opening hours</h3>
+        <table>
+          <tr><td>Monday to Friday</td><td>8:00 to 18:00</td></tr>
+          <tr><td>Saturday</td><td>9:00 to 13:00</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Alex Morgan Physiotherapy. This site gives general information and is not a substitute for a medical assessment.</div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
